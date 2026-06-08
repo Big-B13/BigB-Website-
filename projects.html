@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - BigB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <h1 class="logo">BigB</h1>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+
+                <!-- Video 1: InCulture -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <img src="https://img.youtube.com/vi/xRIUqh31Sng/maxresdefault.jpg" alt="InCulture" class="video-thumbnail">
+                        <div class="play-button">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=xRIUqh31Sng" target="_blank" class="video-link"></a>
+                    </div>
+                    <div class="project-info">
+                        <h3>InCulture</h3>
+                        <p class="project-subtitle">The Project That Started It All</p>
+                        <p class="project-desc">Two years ago, my best friend Bader and I launched InCulture. It was born from a simple desire to connect with interesting people—from fellow students to rising local artists—and share their stories.</p>
+                        <p class="project-desc">Our passion culminated in a 12-hour marathon livestream. With an incredible lineup of guests and sheer determination, we pulled off a massive production entirely on our own.</p>
+                        <a href="https://www.youtube.com/watch?v=xRIUqh31Sng" target="_blank" class="watch-button">Watch on YouTube →</a>
+                    </div>
+                </div>
+
+                <!-- Video 2: Cre8ive -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <img src="https://img.youtube.com/vi/fEgKVt9rNbE/maxresdefault.jpg" alt="Cre8ive" class="video-thumbnail">
+                        <div class="play-button">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=fEgKVt9rNbE" target="_blank" class="video-link"></a>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cre8ive</h3>
+                        <p class="project-subtitle">Building a Hub of Conversation</p>
+                        <p class="project-desc">Cre8ive started as a simple idea between three friends and has blossomed into a bustling live show. Every stream, our studio is now packed with at least five hosts and a buzzing live chat.</p>
+                        <p class="project-desc">As a co-founder, I've guided the show's evolution from a small podcast into a vibrant community.</p>
+                        <a href="https://www.youtube.com/watch?v=fEgKVt9rNbE" target="_blank" class="watch-button">Watch on YouTube →</a>
+                    </div>
+                </div>
+
+                <!-- Video 3: School Project -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <img src="https://img.youtube.com/vi/qWpdsUv5-wM/maxresdefault.jpg" alt="Interview with Plami" class="video-thumbnail">
+                        <div class="play-button">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                        <a href="https://www.youtube.com/watch?v=qWpdsUv5-wM" target="_blank" class="video-link"></a>
+                    </div>
+                    <div class="project-info">
+                        <h3>School Project</h3>
+                        <p class="project-subtitle">Interview with Plami</p>
+                        <p class="project-desc">For a key project in my Creative Business program, I produced a video interview to provide students with an honest look into the world of professional internships.</p>
+                        <p class="project-desc">My role included concept development, conducting the interview, and post-production.</p>
+                        <a href="https://www.youtube.com/watch?v=qWpdsUv5-wM" target="_blank" class="watch-button">Watch on YouTube →</a>
+                    </div>
+                </div>
+
+                <!-- Video 4: Paris Trip -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <div class="video-thumbnail-placeholder">
+                            <svg viewBox="0 0 24 24" fill="#00ff88" style="width: 60px; height: 60px;">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                        <video class="local-video-player" style="display: none;" controls>
+                            <source src="videos/paris-trip.mp4" type="video/mp4">
+                        </video>
+                        <div class="play-button local-play-btn" onclick="playLocalVideo(this)">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cultural Exchange</h3>
+                        <p class="project-subtitle">Paris Trip</p>
+                        <p class="project-desc">Me and some friends/classmates went to Paris to not only have fun but find cultural differences between the Netherlands and Paris and did research firsthand.</p>
+                        <p class="project-desc">This journey allowed us to explore different perspectives, understand local customs, and document our findings.</p>
+                    </div>
+                </div>
+
+                <!-- Slideshow 1: Getting to Know Me -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <div class="project-slideshow" id="slideshow1">
+                            <div class="slide-item active">
+                                <img src="images/IDG cards 1.jpg" alt="IDG Cards 1">
+                            </div>
+                            <div class="slide-item">
+                                <img src="images/IDG cards 2.jpg" alt="IDG Cards 2">
+                            </div>
+                            <div class="slide-item">
+                                <img src="images/IDG cards 3.jpg" alt="IDG Cards 3">
+                            </div>
+                            <div class="slide-item">
+                                <img src="images/shalom shwartz value profile.jpg" alt="Shalom Shwartz">
+                            </div>
+                            <div class="slideshow-dots">
+                                <span class="slideshow-dot active" onclick="goToSlide('slideshow1', 0)"></span>
+                                <span class="slideshow-dot" onclick="goToSlide('slideshow1', 1)"></span>
+                                <span class="slideshow-dot" onclick="goToSlide('slideshow1', 2)"></span>
+                                <span class="slideshow-dot" onclick="goToSlide('slideshow1', 3)"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Getting to Know Me</h3>
+                        <p class="project-subtitle">Self Exploration Journey</p>
+                        <p class="project-desc">Throughout the year, we have done a lot of self exploring projects—The IDG curiosity cards, Ikigai's, IDG beings and leadership styles.</p>
+                        <p class="project-desc">People see me as a genuine person. I love being able to rely on my partners and care about achievements & security.</p>
+                    </div>
+                </div>
+
+                <!-- Slideshow 2: Grow -->
+                <div class="project-item">
+                    <div class="project-media">
+                        <div class="project-slideshow" id="slideshow2">
+                            <div class="slide-item active">
+                                <img src="images/studio 1.jpg" alt="Studio 1">
+                            </div>
+                            <div class="slide-item">
+                                <img src="images/studio 2.jpg" alt="Studio 2">
+                            </div>
+                            <div class="slide-item">
+                                <img src="images/Grow model.jpg" alt="Grow Model">
+                            </div>
+                            <div class="slideshow-dots">
+                                <span class="slideshow-dot active" onclick="goToSlide('slideshow2', 0)"></span>
+                                <span class="slideshow-dot" onclick="goToSlide('slideshow2', 1)"></span>
+                                <span class="slideshow-dot" onclick="goToSlide('slideshow2', 2)"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Grow</h3>
+                        <p class="project-subtitle">Building a Community</p>
+                        <p class="project-desc">From the start I had one goal this year: find others like me that love making content and are willing to work hard for it. And that's exactly what we did.</p>
+                        <p class="project-desc">This project documents the journey of building our creative studio and the growth model we developed to nurture content creators.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 BigB. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
